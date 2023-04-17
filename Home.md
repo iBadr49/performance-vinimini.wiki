@@ -1,7 +1,5 @@
 ## Vind je weg
 
-🧩 [Opdracht]()
-
 🔍 [Anaylse]() 
 
 📝 [Ontwerpen]() 
