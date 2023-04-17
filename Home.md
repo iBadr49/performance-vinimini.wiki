@@ -1,1 +1,13 @@
-Welcome to the performance-matters-optimized-website wiki!
+## Vind je weg
+
+🧩 [Opdracht]()
+
+🔍 [Anaylse]() 
+
+📝 [Ontwerpen]() 
+
+🔨 [Bouwen]() 
+
+🌐 [Integreren]()
+
+💻 [Testen]() 
