@@ -25,8 +25,15 @@ Niet alle layout verschuivingen zijn slecht. Het kan ook zo zijn dat de gebruike
 Wat je aan een ongewenste verschuiving kan doen is checken of afbeeldingen wel een afmeting hebben of css transform gebruiken, in plaats van height en width. Hiermee zou je wat kunnen oplossen.
 
 ### FCP
+FCP betekent First Contentful Paint. FCP meet de tijd vanaf het moment dat de pagina begint te laden tot het moment waarop een deel van de inhoud van de pagina op het scherm wordt weergegeven.<br>
+De FCP van deze website is 1,7. FCP kan tussen de 0 en de 1,8 zitten. Dat zit hier dus goed. <br>
+om deze score te verbeteren zou je de prestatie audit van Lighthouse kunnen uitvoeren en hier vervolgens aan werken.
 
 ### SI
+SI betekent Speed Index. Dit is een meetinstrument voor een website. Het bepaalt de laadtijd van zichtbare delen op de pagina. Deze kan je bijvoorbeeld ook zien in Lighthouse. Speed index is belangrijk bij de SEO samen met de TTI en FCP. Hiermee kan je de website optimaliseren.<br>
+De SI van de website is 2,3. Dit is dus niet optimaal. Dit zouden we kunnen verbeteren door niet gebruikte Javascript te verwijderen.
 
 ### TBT
+TBT betekent Total Blocking Time. Dit is een meetmethode voor het laden van een pagina. Het meet hoelang het duurt voordat er voorbij een blokkade is.<br> De TBT van deze website is 200 ms. Dit mag tussen de 0 ms en 200 ms zitten. Deze website zit dus op het randje. <br>
+Wat ze hieraan kunnen doen is ongebruikte Javascript code verwijderen, een Lighthouse test doen of de code herstructueren.
 
