@@ -37,3 +37,7 @@ De SI van de website is 2,3. Dit is dus niet optimaal. Dit zouden we kunnen verb
 TBT betekent Total Blocking Time. Dit is een meetmethode voor het laden van een pagina. Het meet hoelang het duurt voordat er voorbij een blokkade is.<br> De TBT van deze website is 200 ms. Dit mag tussen de 0 ms en 200 ms zitten. Deze website zit dus op het randje. <br>
 Wat ze hieraan kunnen doen is ongebruikte Javascript code verwijderen, een Lighthouse test doen of de code herstructueren.
 
+## Test resultaat
+![Schermafbeelding 2023-04-20 204753](https://user-images.githubusercontent.com/112856683/233459962-7ecd2dff-5037-42dd-945b-4d6be70a1f77.png)
+
+
