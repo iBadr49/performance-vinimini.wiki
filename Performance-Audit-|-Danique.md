@@ -1,6 +1,3 @@
-# Performance Audit 
-
-
 ## Analyseren
 
 Bij deze opdracht heb ik de uitleg gelezen in de INSTRUCTIONS.
