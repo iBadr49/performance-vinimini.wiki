@@ -1,4 +1,5 @@
 ## Reflectie
+Wij vinden zelf dat de samenwerking goed ging. We wisten beide niet precies wat we van elkaar konden verwachten, omdat we nog nooit hadden samengewerkt. Dit is erg goed gegaan en we hebben goede afspraken gemaakt en elkaar kunnen aanvullen.
 
 ### Danique
 Badr tops:
