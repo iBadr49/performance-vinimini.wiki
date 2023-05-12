@@ -31,5 +31,5 @@ app.get("/producten", (request, response) => {
 ```
 
 Hierna hebben wij alles op kunnen lossen en kregen we dus deze melding:
-<img width="400" alt="Scherm­afbeelding 2023-03-23 om 14 02 14" src="https://github.com/iBadr49/performance-vinimini/assets/112856683/bb67db71-8745-428b-a30f-bc1a82971e56">
+<img width="500" alt="Scherm­afbeelding 2023-03-23 om 14 02 14" src="https://github.com/iBadr49/performance-vinimini/assets/112856683/bb67db71-8745-428b-a30f-bc1a82971e56">
 
