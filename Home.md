@@ -22,3 +22,5 @@
 💻 [Performance Audit | Badr](https://github.com/iBadr49/performance-vinimini/wiki/Performance-Audit-%7C-Badr)
 
 💻 [Performance Audit | Danique](https://github.com/iBadr49/performance-vinimini/wiki/Performance-Audit-%7C-Danique)
+
+📈 [Progressief Enhancement](https://github.com/iBadr49/performance-vinimini/wiki/Progressief-Enhancement)
