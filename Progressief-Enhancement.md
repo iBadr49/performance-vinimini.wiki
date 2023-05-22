@@ -1,5 +1,4 @@
-# Progressief Enhancement
-## Navbar 
+# Navbar 
 
 Tijdens het bouwen van mijn ``` nav ``` dacht ik dat ik op mobile first een menu hamburger navbar ga bouwen en dat doen we using ``` javascript ```, daarna dacht ik aan de mensen die oude devices gebruiken en bij sommige geen ``` javascript ``` hebben of disabeld is.
 
@@ -54,7 +53,7 @@ Eerst heb ik de menu hamburger gebouwd using javascript, hoe ik dat heb gedaan k
     </noscript> 
 ```
 
-## Is de navbar echt met de PROGRESSIEF enhancement methode gemaakt?? | 22/05
+# Is de navbar echt met de PROGRESSIEF enhancement methode gemaakt?? | 22/05
 
 **Nee** Ik wist later pas dat de ``` noscript ``` tag niet echt progressive enhancement is, omdat je voor deze functie de Javascript uit moet zetten op je laptop. Dit zal echt bijna nooit gebeuren, dus het werkt niet goed. We moeten er voor zorgen dat als bij een apparaat de Javascript niet volledig werkt, dat er dan een goede vervanging kan zijn. Zo kan iedereen met elk device op onze website, ook als je Javascript niet of slecht werkt. 
 
