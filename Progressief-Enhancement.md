@@ -1,4 +1,4 @@
-# Navbar 
+# Navbar 26/04
 
 Tijdens het bouwen van mijn ``` nav ``` dacht ik dat ik op mobile first een menu hamburger navbar ga bouwen en dat doen we using ``` javascript ```, daarna dacht ik aan de mensen die oude devices gebruiken en bij sommige geen ``` javascript ``` hebben of disabeld is.
 
